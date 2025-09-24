@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script src="script.js"></script>
+</head>
+<body style="background-color:  rgb(211, 229, 230);">
+    
+   <div class="flex items-center justify-center gap-90 mt-20">
+      
+      <!-- bigger image container -->
+      <div class="w-120">
+        <img src="https://cdn.pixabay.com/photo/2017/10/07/21/37/list-2828012_1280.png" class="w-120 h-120" alt="">
+      </div>
+
+      <!-- wider text div -->
+      <div class="w-90 mb-5">
+        <h3 class="text-5xl mb-5 fw-bolder">My ToDo List</h3>
+        <div>
+          <label for="My List" class="block text-sm text-xl text-gray-900 mb-5">My Top Lists</label>
+          <div class="mt-2">
+            <div
+              class="flex items-center rounded-md bg-white pl-3 outline-1 outline-gray-300 focus-within:outline-2 focus-within:outline-indigo-600 mb-auto">
+              
+              <div class="shrink-0">
+                <img src="https://cdn.pixabay.com/photo/2016/10/10/01/49/hook-1727484_1280.png" width="30px" alt="">
+              </div>
+              &nbsp;
+              <!-- bigger input box -->
+              <input id="todoData" type="text" name="price" placeholder="Enter today's task"
+                class="block w-full bg-gray-300 py-2 px-3 text-lg text-gray-900" />
+              
+              <button type="button" onclick="addTask()"class="text-white bg-gradient-to-br from-green-400 to-blue-600 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-green-200 font-medium rounded-lg text-sm px-5 py-2.5 mx-2 my-2">Add</button>
+            
+            </div>
+          </div>
+        </div>
+        <ul id="todoList" ></ul>
+      </div>
+   </div>
+
+</body>
+</html>
