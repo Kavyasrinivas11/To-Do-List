@@ -4,80 +4,47 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Todo App</title>
-
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-
-  <!-- Font Awesome -->
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-    crossorigin="anonymous"
-    referrerpolicy="no-referrer"
-  />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
   <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
   <script src="script.js"></script>
 </head>
 
 <body class="bg-cyan-50 min-h-screen">
-
-  <!-- Heading -->
   <h1 class="text-4xl md:text-5xl font-extrabold text-center text-slate-800 pt-16 mb-12">
     📝 My ToDo List
   </h1>
 
-  <!-- Main Section -->
   <div class="max-w-7xl mx-auto px-6">
-
     <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
 
-      <!-- Image -->
       <div class="flex justify-center">
-        <img
-          src="https://cdn.pixabay.com/photo/2017/10/07/21/37/list-2828012_1280.png"
-          class="w-74 md:w-[420px] drop-shadow-2xl"
-          alt="Todo"
-        />
+        <img src="https://cdn.pixabay.com/photo/2017/10/07/21/37/list-2828012_1280.png" class="w-74 md:w-[420px] drop-shadow-2xl" alt="Todo" />
       </div>
 
-      <!-- Input + List -->
+    
       <div>
 
         <label class="block text-2xl font-semibold text-slate-700 mb-6 text-center md:text-left">
           My Top Lists
         </label>
 
-        <!-- Input Box -->
         <div class="flex items-center bg-white/40 backdrop-blur-md rounded-xl px-4 py-3 shadow-lg ">
 
-          <img
-            src="https://cdn.pixabay.com/photo/2016/10/10/01/49/hook-1727484_1280.png"
-            class="w-8"
-            alt=""
-          />
+          <img  src="https://cdn.pixabay.com/photo/2016/10/10/01/49/hook-1727484_1280.png"  class="w-8"  alt="" />
 
-          <input
-            id="todoData"
-            type="text"
-            placeholder="Enter today's task"
-            class="flex-1 bg-transparent border-0 outline-none ring-0 focus:ring-0 focus:outline-none text-slate-800 text-lg"
-          />
+          <input id="todoData" type="text" placeholder="Enter today's task" class="flex-1 bg-transparent 
+            border-0 outline-none ring-0 focus:ring-0 focus:outline-none text-slate-800 text-lg" />
 
-          <button
-            type="button"
-            onclick="addTask()"
-            class="bg-gradient-to-r from-green-400 to-blue-500 text-white font-semibold px-6 py-2 rounded-lg hover:scale-105 transition"
-          >
+          <button   type="button" onclick="addTask()" class="bg-gradient-to-r from-green-400 to-blue-500 text-white font-semibold px-6 py-2 rounded-lg 
+            hover:scale-105 transition">
             Add
           </button>
 
         </div>
 
-        <!-- Todo List -->
-        <ul
-          id="todoList"
-          class="mt-8 space-y-3"
-        ></ul>
+        <ul  id="todoList" class="mt-8 space-y-3" ></ul>
 
       </div>
     </div>
